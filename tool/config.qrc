@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/config">
+        <file>ASCII.xlsx</file>
+        <file>ASCII_extend.xlsx</file>
+    </qresource>
+</RCC>

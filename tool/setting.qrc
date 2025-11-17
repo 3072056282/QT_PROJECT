@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/setting">
+        <file>配置文件/ASCII打印字符对照表.xlsx</file>
+        <file>配置文件/扩展ASCII打印字符对照表.xlsx</file>
+    </qresource>
+</RCC>
